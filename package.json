@@ -1,0 +1,23 @@
+{
+  "name": "express-auth-rojas",
+  "version": "1.0.0",
+  "description": "API REST con autenticación JWT, Express y MongoDB Atlas - desplegada en Render",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "author": "Yashira Rojas Alarcon",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
